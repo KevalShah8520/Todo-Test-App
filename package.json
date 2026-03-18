@@ -1,0 +1,26 @@
+{
+  "name": "todo-app-playwright",
+  "version": "1.0.0",
+  "description": "Playwright Automation Suite for Todo App — https://keval-todo-list.netlify.app",
+  "scripts": {
+    "test": "npx playwright test --config=playwright.config.js",
+    "test:chromium": "npx playwright test --config=playwright.config.js --project=Chromium",
+    "test:firefox": "npx playwright test --config=playwright.config.js --project=Firefox",
+    "test:webkit": "npx playwright test --config=playwright.config.js --project=WebKit",
+    "test:headed": "npx playwright test --config=playwright.config.js --headed",
+    "test:ui": "npx playwright test --config=playwright.config.js --ui",
+    "test:login": "npx playwright test tests/login.spec.js --config=playwright.config.js",
+    "test:addtask": "npx playwright test tests/addTask.spec.js --config=playwright.config.js",
+    "test:edittask": "npx playwright test tests/editTask.spec.js --config=playwright.config.js",
+    "test:filter": "npx playwright test tests/filter.spec.js --config=playwright.config.js",
+    "test:archive": "npx playwright test tests/activeArchive.spec.js --config=playwright.config.js",
+    "test:export": "npx playwright test tests/export.spec.js --config=playwright.config.js",
+    "test:darkmode": "npx playwright test tests/darkMode.spec.js --config=playwright.config.js",
+    "test:logout": "npx playwright test tests/logout.spec.js --config=playwright.config.js",
+    "test:ui-general": "npx playwright test tests/generalUI.spec.js --config=playwright.config.js",
+    "report": "npx playwright show-report reports/html-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.0"
+  }
+}
